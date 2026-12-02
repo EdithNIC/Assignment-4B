@@ -257,6 +257,11 @@
   .text-white {
     color: var(--color-white);
   }
+  @media (hover: hover) {
+    .hover\:opacity-90:hover {
+      opacity: 90%;
+    }
+  }
   .focus\:outline-none:focus {
     --tw-outline-style: none;
     outline-style: none;
