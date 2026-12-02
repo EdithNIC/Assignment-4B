@@ -204,6 +204,9 @@
   .hidden {
     display: none;
   }
+  .min-h-screen {
+    min-height: 100vh;
+  }
   .toggle-btn > div {
     rotate: 720deg;
     background-color: transparent;
