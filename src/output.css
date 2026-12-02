@@ -210,6 +210,14 @@
   .bg-slate-50 {
     background-color: var(--color-slate-50);
   }
+  @media (prefers-color-scheme: dark) {
+    .dark\:bg-black {
+      background-color: var(--color-black);
+    }
+    .dark\:text-white {
+      color: var(--color-white);
+    }
+  }
   .toggle-btn > div {
     rotate: 720deg;
     background-color: transparent;
