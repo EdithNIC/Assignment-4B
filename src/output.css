@@ -225,6 +225,9 @@
   .max-w-4xl {
     max-width: var(--container-4xl);
   }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
   .flex-col-reverse {
     flex-direction: column-reverse;
   }
@@ -257,13 +260,24 @@
   .p-6 {
     padding: calc(var(--spacing) * 6);
   }
+  .text-center {
+    text-align: center;
+  }
   .text-3xl {
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
   .text-xl {
     font-size: var(--text-xl);
     line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
   }
   .font-medium {
     --tw-font-weight: var(--font-weight-medium);
@@ -293,6 +307,9 @@
     }
     .sm\:flex-row {
       flex-direction: row;
+    }
+    .sm\:text-left {
+      text-align: left;
     }
   }
   @media (prefers-color-scheme: dark) {
