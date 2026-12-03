@@ -337,6 +337,9 @@
   .text-left {
     text-align: left;
   }
+  .text-right {
+    text-align: right;
+  }
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
@@ -445,6 +448,10 @@
   .after\:right-0::after {
     content: var(--tw-content);
     right: 0px;
+  }
+  .after\:-bottom-20::after {
+    content: var(--tw-content);
+    bottom: calc(var(--spacing) * -20);
   }
   .after\:bottom-0::after {
     content: var(--tw-content);
