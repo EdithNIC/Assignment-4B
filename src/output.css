@@ -427,6 +427,10 @@
     --tw-content: '\201C';
     content: var(--tw-content);
   }
+  .before\:content-\[\'\\201D\'\]::before {
+    --tw-content: '\201D';
+    content: var(--tw-content);
+  }
   .after\:absolute::after {
     content: var(--tw-content);
     position: absolute;
@@ -434,6 +438,14 @@
   .after\:top-0::after {
     content: var(--tw-content);
     top: 0px;
+  }
+  .after\:right-0::after {
+    content: var(--tw-content);
+    right: 0px;
+  }
+  .after\:bottom-0::after {
+    content: var(--tw-content);
+    bottom: 0px;
   }
   .after\:left-0::after {
     content: var(--tw-content);
@@ -472,6 +484,10 @@
   }
   .after\:content-\[\'\\201C\'\]::after {
     --tw-content: '\201C';
+    content: var(--tw-content);
+  }
+  .after\:content-\[\'\\201D\'\]::after {
+    --tw-content: '\201D';
     content: var(--tw-content);
   }
   @media (hover: hover) {
