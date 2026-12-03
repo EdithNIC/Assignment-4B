@@ -254,6 +254,9 @@
     margin-inline-start: calc(calc(var(--spacing) * 8) * var(--tw-space-x-reverse));
     margin-inline-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-x-reverse)));
   }
+  .bg-black {
+    background-color: var(--color-black);
+  }
   .bg-slate-50 {
     background-color: var(--color-slate-50);
   }
@@ -331,6 +334,9 @@
   @media (prefers-color-scheme: dark) {
     .dark\:bg-black {
       background-color: var(--color-black);
+    }
+    .dark\:bg-white {
+      background-color: var(--color-white);
     }
     .dark\:text-indigo-300 {
       color: var(--color-indigo-300);
