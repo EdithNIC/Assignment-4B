@@ -255,6 +255,9 @@
   .max-w-md {
     max-width: var(--container-md);
   }
+  .min-w-4xl {
+    min-width: var(--container-4xl);
+  }
   .scroll-mt-16 {
     scroll-margin-top: calc(var(--spacing) * 16);
   }
@@ -564,6 +567,9 @@
     }
     .sm\:flex-row {
       flex-direction: row;
+    }
+    .sm\:justify-between {
+      justify-content: space-between;
     }
     .sm\:scroll-smooth {
       scroll-behavior: smooth;
