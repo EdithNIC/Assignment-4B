@@ -225,6 +225,9 @@
   .min-h-screen {
     min-height: 100vh;
   }
+  .w-1\/2 {
+    width: calc(1 / 2 * 100%);
+  }
   .max-w-4xl {
     max-width: var(--container-4xl);
   }
