@@ -273,8 +273,8 @@
   .max-w-md {
     max-width: var(--container-md);
   }
-  .min-w-4xl {
-    min-width: var(--container-4xl);
+  .origin-top {
+    transform-origin: top;
   }
   .cursor-pointer {
     cursor: pointer;
@@ -551,17 +551,9 @@
     --tw-content: '\201C';
     content: var(--tw-content);
   }
-  .before\:content-\[\'\\201D\'\]::before {
-    --tw-content: '\201D';
-    content: var(--tw-content);
-  }
   .after\:absolute::after {
     content: var(--tw-content);
     position: absolute;
-  }
-  .after\:top-0::after {
-    content: var(--tw-content);
-    top: 0px;
   }
   .after\:right-0::after {
     content: var(--tw-content);
@@ -570,14 +562,6 @@
   .after\:-bottom-20::after {
     content: var(--tw-content);
     bottom: calc(var(--spacing) * -20);
-  }
-  .after\:bottom-0::after {
-    content: var(--tw-content);
-    bottom: 0px;
-  }
-  .after\:left-0::after {
-    content: var(--tw-content);
-    left: 0px;
   }
   .after\:h-1::after {
     content: var(--tw-content);
@@ -597,24 +581,9 @@
     --tw-translate-x: calc(var(--spacing) * -4);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  .after\:translate-x-2::after {
-    content: var(--tw-content);
-    --tw-translate-x: calc(var(--spacing) * 2);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
   .after\:-translate-y-2::after {
     content: var(--tw-content);
     --tw-translate-y: calc(var(--spacing) * -2);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
-  .after\:-translate-y-3::after {
-    content: var(--tw-content);
-    --tw-translate-y: calc(var(--spacing) * -3);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
-  .after\:translate-y-2::after {
-    content: var(--tw-content);
-    --tw-translate-y: calc(var(--spacing) * 2);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .after\:translate-y-3::after {
@@ -666,10 +635,6 @@
     --tw-content: '';
     content: var(--tw-content);
   }
-  .after\:content-\[\'\\201C\'\]::after {
-    --tw-content: '\201C';
-    content: var(--tw-content);
-  }
   .after\:content-\[\'\\201D\'\]::after {
     --tw-content: '\201D';
     content: var(--tw-content);
@@ -681,10 +646,6 @@
     .hover\:opacity-90:hover {
       opacity: 90%;
     }
-  }
-  .focus\:outline-none:focus {
-    --tw-outline-style: none;
-    outline-style: none;
   }
   .active\:bg-teal-500:active {
     background-color: var(--color-teal-500);
