@@ -246,6 +246,9 @@
   .max-w-md {
     max-width: var(--container-md);
   }
+  .scroll-mt-20 {
+    scroll-margin-top: calc(var(--spacing) * 20);
+  }
   .list-none {
     list-style-type: none;
   }
